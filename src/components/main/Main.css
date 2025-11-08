@@ -1,0 +1,136 @@
+.main {
+  flex: 1;
+  min-height: 100vh;
+  padding-bottom: 15vh;
+  position: relative;
+}
+
+.main .nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  padding: 20px;
+  color: #585858;
+}
+
+.main .nav img {
+  width: 38px;
+  border-radius: 50%;
+}
+
+.main-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.main .greet {
+  padding: 20px;
+  font-size: 56px;
+  color: #666e8b;
+  font-weight: 500;
+  margin: 33px 0;
+}
+
+.main .greet span {
+  background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main .cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.main .card {
+  height: 180px;
+  padding: 15px;
+  background-color: #f0f4f9;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  width: 200px;
+  box-shadow: 4px 5px 15px hsla(225, 13%, 31%, 0.55);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.main .card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  background-color: #e8eef7;
+}
+
+.main .card img {
+  width: 40px;
+  padding: 5px;
+  background-color: #fafafa;
+  border-radius: 20px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.main .card p {
+  font-size: 17px;
+  color: #4b5579;
+}
+
+.main-bottom {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  padding: 0px 20px;
+  margin: auto;
+  max-width: 900px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #f0f4f9;
+  padding: 5px 10px;
+  border-radius: 50px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 6px;
+  font-size: 15px;
+}
+
+.search-box div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-box img {
+  width: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.search-box img:hover {
+  transform: scale(1.1);
+}
+
+.main .bottom-info {
+  font-size: 13px;
+  margin: 7px auto;
+  font-weight: 300;
+  text-align: center;
+  color: #555;
+}
